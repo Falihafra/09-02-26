@@ -1,0 +1,348 @@
+body {
+    background-color: antiquewhite;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar-horizontal {
+    background-color: rgb(137, 185, 150);
+    display: flex;
+    justify-content: center;
+    padding: 1px 0;
+    width: 100%;
+    margin: 0;
+}
+
+.navbar-horizontal ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 10px;
+}
+
+.navbar-horizontal a {
+    display: block;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: black;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.navbar-horizontal a:hover {
+    background-color: rgb(46, 85, 54);
+    color: white;
+    transform: translateY(-2px);
+}
+
+.back-home {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: rgb(46, 85, 54);
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    margin: 10px 0;
+    margin-left: 20px;
+}
+
+.back-home:hover {
+    background-color: rgb(37, 67, 43);
+    transform: translateY(-2px);
+}
+
+/* Import Google Font agar lebih modern */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f9f4; /* Hijau sangat muda (baby green background) */
+    color: #2d4f3c; 
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Header & Title */
+h1 {
+    color: #4a7c59;
+    margin-bottom: 20px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Navbar */
+.navbar-horizontal {
+    background-color: #8fbc8f; /* Darker baby green */
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-horizontal ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar-horizontal ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar-horizontal ul li a:hover {
+    color: #d1f2d1;
+}
+
+/* Profile Image */
+img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%; /* Membuat foto jadi bulat */
+    border: 5px solid #c8e6c9;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+/* Content Container */
+.intro {
+    max-width: 600px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+hr {
+    width: 60%;
+    border: 0;
+    height: 1px;
+    background: #c8e6c9;
+    margin: 20px 0;
+}
+
+/* Identity List */
+.identity {
+    list-style: none;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+}
+
+.identity li {
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    border-bottom: 1px dashed #e0e0e0;
+}
+
+.identity li:last-child {
+    border-bottom: none;
+}
+
+/* Custom Colors for Classes */
+.red { color: #d32f2f; font-weight: 600; }
+.brown { color: #795548; font-weight: 600; }
+.yellow { color: #8d6e63; /* Diubah ke cokelat lembut agar tetap terbaca */ background: #fff9c4; padding: 10px; border-radius: 8px; }
+
+/* Section Content */
+.content {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.content p:first-child {
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: #4a7c59;
+}
+
+/* Portfolio Page Styling */
+body {
+    background-color: rgb(107, 130, 117);
+    margin: 0;
+    padding: 0;
+    font-family: 'Verdana', sans-serif;
+}
+
+/* Back Home Button */
+.back-home {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: rgb(46, 85, 54);
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    margin: 20px;
+    font-weight: bold;
+    font-size: medium;
+}
+
+.back-home:hover {
+    background-color: rgb(37, 67, 43);
+    transform: translateY(-2px);
+}
+
+/* Portfolio Container */
+.portfolio-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Page Title */
+.page-title {
+    color: rgb(255, 255, 255);
+    font-family: 'Georgia', serif;
+    font-size: xx-large;
+    text-align: center;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.subtitle {
+    color: rgb(223, 255, 82);
+    font-size: large;
+    text-align: center;
+    margin-bottom: 50px;
+    font-weight: bold;
+}
+
+/* Portfolio Section */
+.portfolio-section {
+    margin-bottom: 40px;
+}
+
+/* Achievement Card */
+.achievement {
+    background: rgba(137, 185, 150, 0.15);
+    border: 2px solid rgb(137, 185, 150);
+    border-radius: 15px;
+    padding: 30px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.achievement:hover {
+    transform: translateY(-5px);
+    background: rgba(137, 185, 150, 0.25);
+    box-shadow: 0 8px 20px rgba(137, 185, 150, 0.3);
+}
+
+/* Achievement Badge */
+.achievement-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, rgb(223, 255, 82), rgb(200, 220, 60));
+    color: rgb(46, 85, 54);
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: medium;
+    margin-bottom: 15px;
+}
+
+/* Achievement Title */
+.achievement-title {
+    color: rgb(255, 255, 255);
+    font-family: 'Georgia', serif;
+    font-size: x-large;
+    margin: 15px 0;
+    text-align: center;
+    line-height: 1.4;
+}
+
+/* Achievement Image */
+.achievement-image {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.achievement-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    display: inline-block;
+    max-height: 400px;
+}
+
+.achievement-image img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(137, 185, 150, 0.4);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .portfolio-container {
+        padding: 20px 15px;
+    }
+
+    .page-title {
+        font-size: x-large;
+        margin-bottom: 5px;
+    }
+
+    .subtitle {
+        font-size: medium;
+        margin-bottom: 30px;
+    }
+
+    .achievement {
+        padding: 20px;
+    }
+
+    .achievement-title {
+        font-size: large;
+    }
+
+    .achievement-badge {
+        font-size: small;
+        padding: 8px 16px;
+    }
+
+    .back-home {
+        margin: 15px;
+        width: calc(100% - 30px);
+        text-align: center;
+    }
+
+    .achievement-image img {
+        max-height: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-title {
+        font-size: large;
+    }
+
+    .achievement {
+        padding: 15px;
+        border-radius: 10px;
+    }
+
+    .achievement-title {
+        font-size: medium;
+    }
+}
+
+
+
